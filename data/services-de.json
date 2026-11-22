@@ -22,20 +22,22 @@
   },
   {
     "slug": "android-app-rescue", "de_slug": "android-app-modernisierung",
-    "title": "Android-App modernisieren & bestehenden Code übernehmen",
-    "heading": "Bringen Sie Ihre Android-App wieder voran.",
-    "description": "Android-Apps stabilisieren, bestehenden Code übernehmen und schrittweise modernisieren. Technische Reviews und Umsetzung mit James Cullimore.",
-    "intro": "Jedes Release wird mühsam, nach einer Übergabe fehlen Informationen oder neue Funktionen bleiben hinter alten Problemen liegen. Ich helfe Teams, ihren bestehenden Code zu verstehen und einen umsetzbaren Weg zur Verbesserung zu finden.",
+    "work_heading": "Wobei wir Sie unterstützen",
+    "start_heading": "Was Sie aus einem technischen Review mitnehmen",
+    "title": "Android-App modernisieren: Java, Kotlin & bestehender Code",
+    "heading": "Ihre Android-App modernisieren. Schritt für Schritt.",
+    "description": "Bestehende Android-App modernisieren: Java nach Kotlin migrieren, Fehler beheben und Releases absichern. Technisches Review und Umsetzung durch JCSE.",
+    "intro": "Ihre App ist im Einsatz, aber Änderungen dauern zu lange? Wir helfen Ihnen, bestehenden Android-Code zu übernehmen, Fehler zu beheben und die App schrittweise weiterzuentwickeln. James Cullimore ist Ihr Ansprechpartner für die technische Abstimmung.",
     "fit": "Für Teams, die eine unbekannte App übernehmen, Java-Code pflegen oder Änderungen wieder mit mehr Sicherheit ausliefern möchten.",
     "work": [
-      ["Das Problem verstehen", "Code, Build-Konfiguration und Release-Prozess mit Ihrem Team prüfen. Blockaden nachvollziehen und dringende Fehler von längerfristiger Wartung unterscheiden."],
+      ["Code und Release-Prozess prüfen", "Code, Build-Konfiguration und Release-Prozess mit Ihrem Team prüfen. Blockaden nachvollziehen und dringende Fehler von längerfristiger Wartung unterscheiden."],
       ["Wichtige Abläufe stabilisieren", "Gemeinsam festlegen, welche Nutzerabläufe und Fehler zuerst bearbeitet werden müssen. Änderungen gezielt umsetzen und mit passenden Regressionstests absichern."],
       ["Schrittweise modernisieren", "Java-Code nach Kotlin überführen, problematische Abhängigkeiten ersetzen oder die Architektur dort verbessern, wo ohnehin Funktionen geändert werden."]
     ],
-    "start": "Wenn der Umfang noch unklar ist, beginnen wir mit einem gezielten Review. Wir legen fest, welche Bereiche ich prüfe, besprechen die Ergebnisse und priorisieren die nächsten Schritte. Anschließend kann ich Änderungen mit Ihrem Team umsetzen oder einen vereinbarten Teil der Arbeit übernehmen.",
+    "start": "Wir vereinbaren zuerst, welche Teile der App wir prüfen. Sie erhalten eine Einschätzung der wichtigsten Probleme, eine priorisierte Liste der nächsten Schritte und eine Empfehlung, welche Änderungen sich einzeln umsetzen lassen. Danach entscheiden Sie, ob Ihr Team die Arbeit übernimmt oder wir Sie bei der Umsetzung unterstützen.",
     "questions": [
       ["Muss die App komplett neu geschrieben werden?", "Nicht automatisch. Bestehendes Verhalten, Release-Vorgaben und der Wartungsaufwand einer neuen Lösung spielen eine Rolle. Eine gezielte Änderung kann der bessere Einstieg sein."],
-      ["Können Sie nach dem Weggang eines Entwicklers helfen?", "Ja. Wir können mit dem Repository, den Build-Anweisungen und den bekannten Problemen beginnen, Lücken identifizieren und eine überschaubare Übergabe und Umsetzung vereinbaren."],
+      ["Können Sie nach dem Weggang eines Entwicklers helfen?", "Ja. Wir prüfen zunächst den vorhandenen Code, die Build-Anleitung und die bekannten Probleme. Daraus ergibt sich, was für eine verlässliche Übernahme fehlt und welche Arbeiten zuerst nötig sind."],
       ["Können wir zunächst nur ein Review beauftragen?", "Ja. Ein Review kann ein eigenständiger Auftrag sein. Umfang und erwartete Ergebnisse vereinbaren wir vor Beginn."]
     ],
     "subject": "Anfrage zur Android-App-Modernisierung",
