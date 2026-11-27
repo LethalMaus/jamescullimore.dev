@@ -261,7 +261,7 @@ write('de/leistungen/index.html', page('Android-Freelancer in Deutschland – Le
 
 # The training landing page shares the company shell and has its own scoped layout.
 training = (ROOT/'templates/security-training.html').read_text()
-write('android-security-training/index.html', page('Android Security Training & Workshops', 'Hands-on Android security workshops led by James Cullimore. Explore four practical modules, vulnerable and secure app labs, and tailored team training.', '/android-security-training/', training, scripts='<link rel="stylesheet" href="/android-security-training/training.css">'))
+write('android-security-training/index.html', page('Android Security Training for Teams', 'A live Android security workshop for developers, QA and security engineers. Choose a focused half-day or a longer programme with James Cullimore, remote or onsite.', '/android-security-training/', training, scripts='<link rel="stylesheet" href="/android-security-training/training.css">'))
 
 testimonial_names={'jc-bachmann':'J&C Bachmann','benefits-me':'Benefits.me','lexoffice':'Lexoffice','marktgalerie':'Marktmeister Pro','neurofly':'Neurofly','farmerjoe':'farmerJoe'}
 for p in projects:
